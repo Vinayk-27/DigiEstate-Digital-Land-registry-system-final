@@ -1,19 +1,3 @@
-<div align="center">
-</div>
+DigiEstate – Digital Land Registry System | React, TypeScript, Spring Boot, MySQL, Leaflet.js
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1hQvdjnZrzl7rlJ23fxhkPKxEFedUnYjx
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Developed a full-stack digital land registry platform to manage land ownership, property records, transactions, and documents. Integrated Leaflet.js-based GIS mapping to visualize land parcels using GPS coordinates and implemented JWT authentication, role-based access control, REST APIs, and JPA/Hibernate for secure data management. Built as a team of 4 for the final-year engineering project.
